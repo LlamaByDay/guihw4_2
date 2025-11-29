@@ -1,0 +1,64 @@
+<!-- github.com/llamabyday -->
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.3/themes/dark-hive/jquery-ui.css">
+        <link rel="stylesheet" href="hw4_2.css"/>
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+        <script src="https://code.jquery.com/ui/1.13.3/jquery-ui.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/additional-methods.min.js"></script>
+
+        <script src="validation_2.js"></script>
+    </head>
+    <body>
+        <div id="tabContainer">
+            <ul id="tabList">
+                <li><a href="#mainTab"><span>Main</span></a></li>
+                <li><a href="#managementTab"><span>Tab Management</span></a></li>
+            </ul>
+            <div id="mainTab" class="main">
+                <h1>Build a Table</h1>
+                <div class="bodyAlign">
+                    <div class="formDiv">
+                        <form id="rangeForm">
+                            <p>Enter a horizontal range for the table:</p>
+                            <p class="errorText" id="horizontalError"></p>
+                            <div>
+                                <input class="valid" id="horizontalMin" name="horizontalMin">
+                                <span>-</span>
+                                <input class="valid" id="horizontalMax" name="horizontalMax">
+                            </div>
+                            <p></p> <!-- Empty <p>> for holding error messages without having to mess with spacing -->
+                            <div class="slider" id="sliderHorizontal"></div>
+                            <p>Enter a vertical range for the table:</p>
+                            <p class="errorText" id="verticalError"></p>
+                            <div>
+                                <input class="valid" id="verticalMin" name="verticalMin">
+                                <span>-</span>
+                                <input class="valid" id="verticalMax" name="verticalMax">
+                            </div>
+                            <p></p>
+                            <div class="slider" id="sliderVertical"></div>
+                            <br>
+                            <button type="submit" id="submitSubmit">Display Table</button>
+                            <!-- <button type="button" id="submitButton" onclick="buttonClicked()">Display Table</button> -->
+                        </form>
+                    </div>
+                    <div class="pDiv">
+                        <p>Create a custom multiplication table by entering the vertical and horizontal ranges in the spaces below. Values must be between 99 and -99.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="managementTab">
+                <div class="buttonContainer" id="buttonContainer">
+                    <button class="deleteButton" onclick="deleteAll()">Delete All Tabs</button><br><br>
+                </div>
+            </div>
+
+        </div>
+        <script src="hw4_2.js"></script>
+    </body>
+</html>

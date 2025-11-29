@@ -1,0 +1,174 @@
+/* github.com/llamabyday */
+
+.ui-tabs .ui-tabs-panel {
+    margin:0;
+}
+.ui-slider {
+    background-image: none;
+}
+
+body {
+    background-color: black;
+    color: skyblue;
+    font-family: Arial, Helvetica, sans-serif
+}
+#tabContainer {
+    background-color: black;
+    background-image: none;
+    margin: none;
+    padding: none;
+    border: none;
+    /*height: 95vh;*/
+}
+.main {
+    margin: 50px 50px 0px 50px;
+}
+h1 {
+    border-color: lightskyblue;
+    border-style: solid;
+    border-width: 4px;
+    background-color: black;
+    color: lightskyblue;
+    width: fit-content;
+    padding: 15px 20px 10px 20px;
+    font-size: 48px;
+    font-style: bold;
+}
+
+.bodyAlign { /* Leftover code from an earlier version, grid layout is no longer really necessary */
+    display: grid;
+    max-width: 800px;
+}
+.formDiv {
+    grid-column: 1;
+    grid-row: 2;
+}
+.pDiv {
+    grid-column: 1;
+    grid-row: 1;
+    max-width: 310px;
+    margin-left: 52px;
+    margin-top: 10px;
+    border: solid lightskyblue 3px;
+}
+.pDiv > p {
+    margin: 10px;
+}
+form {
+    margin:  30px 50px 30px 50px;
+    padding: 10px;
+    border-style: double;
+    border-width: 8px;
+    width: fit-content;
+    display: block;
+    text-align: center;
+    background-color: lightskyblue;
+    color: black;
+}
+form > p {
+    margin: 10px;
+}
+input {
+    color: white;
+    background-color: black;
+    border-style: solid;
+    border-color: white;
+    width: 40px;
+    text-align:center;
+}
+
+/* Chrome and Firefox have two different methods for getting rid of the arrow ticker things from number inputs*/
+input[type=number]::-webkit-inner-spin-button { 
+  -webkit-appearance: none;
+}
+input[type=number] { 
+    -moz-appearance: textfield;
+    appearance: textfield;
+    margin: 0; 
+}
+
+#submitButton {
+    margin: 0 0 10px 0;
+}
+.errorText{
+    color:red;
+}
+.invalid {
+    border-color:red;
+    border-style:solid ;
+    padding:2px;
+}
+button {
+    background-color: black;
+    color: white;
+    border-color: white;
+}
+.tableScroll {
+    overflow-x: scroll;
+    margin: 36px 26px 0px 26px;
+    max-height: 70vh;
+    border: double black 8px;
+    background-color: lightskyblue;
+    max-width: fit-content;
+    overscroll-behavior: none;
+}
+table {
+    border-collapse: seperate;
+    border-spacing: 0;
+}
+td {
+    width: 40px;
+    min-width: 40px;
+    height: 40px;
+    min-height: 40px;
+    border-style:solid;
+    border-color: black;
+    border-width: 1.5px;
+    text-align: center;
+    color: black;
+}
+
+/* Overcomplicated selectors to style header row and first column */
+tr:first-child > td:not(td:first-child) { /* All cells in first row but the first cell */
+    background-color: black;
+    color: lightskyblue;
+    border-color: black;
+    position: sticky;
+    top: 0;
+    &:not(td:last-child) { /* All cells in first row but the first and last cell */
+        border-right-color: lightskyblue;
+    }
+}
+tr:not(tr:first-child) { 
+    td:first-child { /* First cell of all rows but the first row */
+        background-color: black;
+        color: lightskyblue;
+        border-color: black;
+        position:sticky;
+        left:0;
+    }
+    &:not(tr:last-child) > td:first-child { /* First cell of all rows but the first and last rows */
+        border-bottom-color: lightskyblue;
+    }
+}
+tr:not(tr:first-child) > td:not(td:first-child) { /* All cells that are not in the first row and are not the first cell of a row */
+    background-color: lightskyblue;
+}
+tr:first-child > td:first-child { /* First cell of first row */
+    background-color: lightskyblue;
+    position:sticky;
+    top: 0;
+    left: 0;
+}
+
+.slider {
+    margin-left: 40px;
+    margin-right: 40px;
+}
+
+.deleteButton {
+    margin: 20px 0px 0px 0px;
+}
+div#buttonContainer {
+    margin: 50px;
+}
